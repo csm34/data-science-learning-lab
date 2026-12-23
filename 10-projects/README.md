@@ -1,3 +1,9 @@
+# Projects
+
+This section contains practical projects developed throughout my Data Science and AI learning journey.
+
+The projects focus on applying technical knowledge to real-world problems, developing analytical thinking, and building practical solutions with data and AI technologies.
+
 ## Project Categories
 
 ### 1. Data Analysis Projects
@@ -40,14 +46,34 @@
 - Embedding and Semantic Search
 - AI-Powered Document Analysis
 - Intelligent Chatbots
+- Multimodal AI Applications
+- Fine-Tuning and Model Adaptation
 
-### 6. AI Engineering Projects
-- AI Agents
-- Tool Calling and Function Calling
-- Agentic Workflows
-- API-Based AI Integrations
+### 6. AI-Assisted Data and Business Workflows
+- AI-Assisted Data Analysis
+- AI-Assisted SQL and Python Development
+- Automated Business Reporting
+- AI-Powered Business Insights
+- AI-Assisted Research and Documentation
+- Human-AI Collaboration
+
+### 7. AI Engineering Projects
 - AI Application Development
+- LLM API Integrations
+- Model Context Protocol (MCP)
+- Tool Calling and Function Calling
 - AI Application Deployment
+- AI Evaluation and Monitoring
+
+### 8. Agentic AI Projects
+- AI Agents
+- Tool-Using Agents
+- Multi-Step Agentic Workflows
+- Multi-Agent Systems
+- Task Planning and Decomposition
+- Agent Memory and Context Management
+- Human-in-the-Loop Agents
+- Agent Evaluation and Monitoring
 
 ## Project Difficulty Levels
 
@@ -56,3 +82,14 @@ Each project will also be classified by difficulty:
 - Beginner
 - Intermediate
 - Advanced
+
+## Project Quality Standards
+
+Each project should demonstrate:
+
+- A clearly defined problem and objective.
+- Appropriate technology and methodology selection.
+- Reproducible implementation.
+- Evaluation of results and limitations.
+- Responsible AI usage where applicable.
+- Clear documentation and practical business value.
