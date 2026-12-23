@@ -8,8 +8,6 @@ The objective is to build a strong technical vocabulary, understand concepts in 
 
 | English Term | Area | Definition | Example |
 |---|---|---|---|
-| Dataset | Data Science | A structured collection of data used for analysis or modeling. | A dataset containing customer transactions. |
-| Feature | Machine Learning | An input variable used by a machine learning model. | Customer age, purchase frequency, and total spending. |
 | Target Variable | Machine Learning | The variable a model aims to predict. | Predicting whether a customer will churn. |
 | Algorithm | Machine Learning | A set of computational steps used to solve a problem. | Logistic Regression is a classification algorithm. |
 | Model | Machine Learning | A learned representation or function used to make predictions or decisions. | A trained model predicting customer churn. |
