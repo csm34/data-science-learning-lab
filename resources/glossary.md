@@ -29,6 +29,8 @@ The objective is to build a strong technical vocabulary, understand concepts in 
 | Prompt Engineering | Generative AI | The practice of designing and refining instructions given to AI models. | Asking an LLM to return information in JSON format. |
 | AI Agent | AI Engineering | A system that uses an AI model to pursue tasks, potentially interacting with tools and external systems. | An assistant that searches a database and generates a report. |
 
+
+----------------------------
 ## How to Use This Glossary
 
 Each new term should include:
